@@ -1,0 +1,117 @@
+:root {
+    --background: #f5f5f5;
+    --card: #ffffff;
+    --text: #222222;
+    --primary: #2e6f95;
+    --success: #2a9d8f;
+    --warning: #e9c46a;
+    --danger: #d62828;
+    --secondary: #6c757d;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Trebuchet MS', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.card {
+    background: var(--card);
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(180px, 1fr));
+    gap: 8px;
+}
+
+.form-actions {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 8px;
+}
+
+input,
+select,
+button {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #d6d6d6;
+    margin-bottom: 8px;
+}
+
+form input,
+form select {
+    width: 100%;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+.btn-info {
+    background: var(--primary);
+    color: #fff;
+}
+
+.btn-success {
+    background: var(--success);
+    color: #fff;
+}
+
+.btn-warn {
+    background: var(--warning);
+}
+
+.btn-danger {
+    background: var(--danger);
+    color: #fff;
+}
+
+.btn-secondary {
+    background: var(--secondary);
+    color: #fff;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border-bottom: 1px solid #ececec;
+    text-align: left;
+    padding: 8px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 12px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}

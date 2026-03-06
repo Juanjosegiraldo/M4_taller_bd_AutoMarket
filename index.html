@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoMarket Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>AutoMarket Panel</h1>
+
+        <section class="card">
+            <h2>Database Tools</h2>
+            <div class="form-actions">
+                <button type="button" id="createTablesBtn" class="btn-info">Create DB/Tables</button>
+                <button type="button" id="clearDataBtn" class="btn-secondary">Clear Table Data</button>
+                <button type="button" id="dropDatabaseBtn" class="btn-danger">Drop Database</button>
+            </div>
+            <p id="schemaStatus"></p>
+        </section>
+
+        <section class="card">
+            <h2>Bulk CSV Upload</h2>
+            <form id="bulkUploadForm">
+                <input type="file" id="csvFile" accept=".csv" required>
+                <button type="submit" class="btn-info">Upload CSV</button>
+            </form>
+            <p id="uploadStatus"></p>
+        </section>
+
+        <section class="card">
+            <h2 id="userFormTitle">User Form</h2>
+            <form id="userForm" class="form-grid">
+                <input type="hidden" id="userId">
+                <input type="text" id="userName" placeholder="Name" required>
+                <input type="text" id="userPhone" placeholder="Phone">
+                <select id="userRole" required>
+                    <option value="seller">seller</option>
+                    <option value="buyer">buyer</option>
+                    <option value="both">both</option>
+                </select>
+                <div class="form-actions">
+                    <button type="submit" class="btn-success">Save User</button>
+                    <button type="button" id="cancelUserBtn" class="btn-secondary" style="display:none;">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Users</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Phone</th>
+                        <th>Role</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="usersTableBody"></tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2 id="vehicleFormTitle">Vehicle Form</h2>
+            <form id="vehicleForm" class="form-grid">
+                <input type="hidden" id="vehicleId">
+                <input type="text" id="licensePlate" placeholder="License Plate" required>
+                <input type="text" id="vehicleBrand" placeholder="Brand" required>
+                <input type="text" id="vehicleColor" placeholder="Color">
+                <input type="text" id="vehicleStatus" placeholder="Vehicle Status">
+                <div class="form-actions">
+                    <button type="submit" class="btn-success">Save Vehicle</button>
+                    <button type="button" id="cancelVehicleBtn" class="btn-secondary" style="display:none;">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Vehicles</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>License Plate</th>
+                        <th>Brand</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="vehiclesTableBody"></tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2 id="transactionFormTitle">Transaction Form</h2>
+            <form id="transactionForm" class="form-grid">
+                <input type="hidden" id="transactionId">
+                <select id="transactionInventory" required></select>
+                <select id="transactionUser" required></select>
+                <select id="transactionType" required>
+                    <option value="purchase">purchase</option>
+                    <option value="sale">sale</option>
+                </select>
+                <input type="date" id="transactionDate" required>
+                <div class="form-actions">
+                    <button type="submit" class="btn-success">Save Transaction</button>
+                    <button type="button" id="cancelTransactionBtn" class="btn-secondary" style="display:none;">Cancel</button>
+                </div>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Transactions</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Type</th>
+                        <th>License Plate</th>
+                        <th>User</th>
+                        <th>Date</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="transactionsTableBody"></tbody>
+            </table>
+        </section>
+    </main>
+
+    <script type="module" src="/main.js"></script>
+</body>
+</html>

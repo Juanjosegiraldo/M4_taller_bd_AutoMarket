@@ -1,0 +1,30 @@
+{
+  "name": "m4_post_exam",
+  "version": "1.0.0",
+  "description": "Small Node.js project for managing **users**, **vehicles**, and **inventory** with MySQL.",
+  "main": "main.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "nodemon server.js",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "csv-parser": "^3.2.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "mysql2": "^3.19.0",
+    "nodemon": "^3.1.14"
+  },
+  "devDependencies": {
+    "vite": "^7.3.1"
+  }
+}
